@@ -39,7 +39,8 @@ class sway (
   $core = [
     'sway', 'swaybg', 'swaylock', 'swayidle',
     'waybar', 'fuzzel', 'mako-notifier', 'foot',
-    'xdg-desktop-portal-wlr', 'grim', 'slurp', 'wl-clipboard',
+    'xdg-desktop-portal-wlr', 'slurp', 'wl-clipboard',
+    'fonts-jetbrains-mono',
   ]
   $tools = ['btop', 'ranger', 'fastfetch', 'cava', 'tty-clock', 'cmatrix', 'pipes-sh']
   $packages = $extras ? {

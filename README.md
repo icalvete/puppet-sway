@@ -16,7 +16,12 @@ default session: you pick sway at the login screen when you want it.
 | `extras` | `true` | Terminal tools: btop, ranger, fastfetch, cava, tty-clock, cmatrix, pipes-sh. |
 
 Packages: sway, swaybg, swaylock, swayidle, waybar, fuzzel, mako-notifier, foot,
-xdg-desktop-portal-wlr, grim, slurp and wl-clipboard, all with `--no-install-recommends`.
+xdg-desktop-portal-wlr, slurp, wl-clipboard and fonts-jetbrains-mono, all with
+`--no-install-recommends`.
+
+`ensure => absent` purges exactly that list, so it must not include anything the machine
+had before. That is why grim (screenshots) is left out: Ubuntu's desktop often has it
+already. Install it on its own if the machine lacks it.
 
 Its own session is `/usr/share/wayland-sessions/sway-session.desktop`, which runs
 `/usr/local/bin/sway-session`. The `sway.desktop` that comes with the package is left alone.
