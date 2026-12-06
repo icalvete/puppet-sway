@@ -77,6 +77,16 @@ class sway (
       require => Package['sway'],
     }
 
+    # Ubuntu's waybar, mako and foot packages enable their user services for every
+    # graphical session, GNOME included. sway starts its own bar and notifications
+    # from its config, so these would fail under GNOME and double up under sway.
+    $wants = '/etc/systemd/user/graphical-session.target.wants'
+    file { ["${wants}/waybar.service", "${wants}/mako.service",
+            "${wants}/foot-server.service", "${wants}/foot-server.socket"]:
+      ensure  => absent,
+      require => Package[$packages],
+    }
+
     file { $session:
       ensure  => file,
       owner   => 'root',

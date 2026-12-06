@@ -23,6 +23,11 @@ xdg-desktop-portal-wlr, slurp, wl-clipboard and fonts-jetbrains-mono, all with
 had before. That is why grim (screenshots) is left out: Ubuntu's desktop often has it
 already. Install it on its own if the machine lacks it.
 
+Ubuntu's waybar, mako and foot packages enable their user services for every graphical
+session, GNOME included. This class turns that off (it removes those links from
+`/etc/systemd/user/graphical-session.target.wants`): sway starts its bar and notifications
+from its own config, and under GNOME they would only fail.
+
 Its own session is `/usr/share/wayland-sessions/sway-session.desktop`, which runs
 `/usr/local/bin/sway-session`. The `sway.desktop` that comes with the package is left alone.
 

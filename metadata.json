@@ -1,6 +1,6 @@
 {
   "name": "icalvete-sway",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "icalvete",
   "summary": "sway as an extra login session, from the distribution, with a clean way back",
   "license": "Apache-2.0",
