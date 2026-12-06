@@ -1,0 +1,16 @@
+{
+  "name": "icalvete-sway",
+  "version": "0.1.0",
+  "author": "icalvete",
+  "summary": "sway as an extra login session, from the distribution, with a clean way back",
+  "license": "Apache-2.0",
+  "source": "https://github.com/icalvete/puppet-sway",
+  "project_page": "https://github.com/icalvete/puppet-sway",
+  "dependencies": [],
+  "operatingsystem_support": [
+    { "operatingsystem": "Ubuntu", "operatingsystemrelease": ["26.04"] }
+  ],
+  "requirements": [
+    { "name": "puppet", "version_requirement": ">= 6.0.0 < 9.0.0" }
+  ]
+}

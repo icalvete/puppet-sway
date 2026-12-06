@@ -1,0 +1,8 @@
+<%- | String $label, String $launcher | -%>
+[Desktop Entry]
+# Managed by Puppet (class sway).
+Name=<%= $label %>
+Comment=A light tiling Wayland compositor
+Exec=<%= $launcher %>
+Type=Application
+DesktopNames=sway

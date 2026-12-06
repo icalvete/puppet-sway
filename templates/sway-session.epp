@@ -1,0 +1,9 @@
+<%- | Hash $environment, String $flags | -%>
+#!/bin/sh
+# Managed by Puppet (class sway). Starts sway as a login session.
+export XDG_CURRENT_DESKTOP=sway
+export XDG_SESSION_DESKTOP=sway
+<% $environment.each |$k, $v| { -%>
+export <%= $k %>='<%= $v %>'
+<% } -%>
+exec /usr/bin/sway<%= $flags %> "$@"
